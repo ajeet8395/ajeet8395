@@ -1,34 +1,39 @@
-<h1 align="center">Hi 👋, I'm Ajeet Singh</h1>
-<h3 align="center">A passionate fullStack Developer from India</h3>
+<a href="https://ajeetsingh.in">
+  <img src="./banner.svg" width="100%" alt="Ajeet Singh, frontend engineer. I find why a screen is slow, then fix it. A sketched line runs jagged at about 23 fps, then settles at about 30 fps after the fix.">
+</a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ajeet8395&label=Profile%20views&color=0e75b6&style=flat" alt="ajeet8395" /> </p>
+I build web and Android apps with React, TypeScript and Next.js. Most of my recent work is live video, admin panels and making slow screens fast.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ajeet8395" alt="ajeet8395" /></a> </p>
+**I'm looking for a frontend or full stack role**, and I can join right after 30 December 2026.
 
-<p align="left"> <a href="https://twitter.com/ajeetra29447630" target="blank"><img src="https://img.shields.io/twitter/follow/ajeetra29447630?logo=twitter&style=for-the-badge" alt="ajeetra29447630" /></a> </p>
+<a href="mailto:ajeetsi8395@gmail.com"><img src="./email.svg" height="42" alt="Email me"></a>
+<a href="https://linkedin.com/in/ajeetsingh83"><img src="./linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://drive.google.com/file/d/17pb8yKFnX6Y-3wGlDxhQl09QWfUb_nJu/view"><img src="./resume.svg" height="42" alt="Resume"></a>
+<a href="https://ajeetsingh.in"><img src="./portfolio.svg" height="42" alt="Portfolio"></a>
 
-- 🔭 I’m currently working on **SkillSwap**
+## The story behind that line
 
-- 🌱 I’m currently learning **Nodejs, Expressjs, MongoDb**
+People going live from a phone browser saw choppy video, and their phones got hot. I profiled two real phones and found the face filter blocking the main thread for 54 to 81% of the time.
 
-- 👨‍💻 All of my projects are available at [https://ajeet.vercel.app/](https://ajeet.vercel.app/)
+So I built a governor. When a frame takes longer than 33 ms, it lowers the resolution first, and the frame rate only after that. In a 100-minute live test, the average went from about 23 to 30 fps, and the phone's peak temperature fell from 46.5 °C to 41.2 °C.
 
-- 💬 Ask me about **React, Nextjs, Tailwinds**
+<img src="./first-load.svg" width="100%" alt="96 KB loads first. The rest of the 29-module admin panel waits until you open it. Ten blocks out of a hundred are filled.">
 
-- 📫 How to reach me **ajeetsi8395@gmail.com**
+That one is an admin panel I built in React and TypeScript, with role-based access and a custom role builder. Every route loads its own code, so opening the dashboard takes about 10% of the total JavaScript.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/ajeetra29447630" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ajeetra29447630" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ajeetsingh83/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ajeetsingh83/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/19bcs1991/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/19bcs1991/" height="30" width="40" /></a>
-</p>
+## Things you can open
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://karma-runner.github.io/latest/index.html" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/karma.svg" alt="karma" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<a href="https://ai-interview-platform-ten-blond.vercel.app/"><img src="./interview.png" width="49%" alt="AI Interview Platform home page"></a>
+<a href="https://weather-application-seven-silk.vercel.app/"><img src="./weather.png" width="49%" alt="Modern Weather showing New Delhi"></a>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ajeet8395&show_icons=true&locale=en&layout=compact" alt="ajeet8395" /></p>
+**[AI Interview Platform](https://ai-interview-platform-ten-blond.vercel.app/)** ([code](https://github.com/ajeet8395/AI-Interview-Platform))<br>
+Book a mock interview, take it on a video call, and get a feedback report written by Gemini. Next.js, Prisma, PostgreSQL, Stream, Clerk and Stripe.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ajeet8395&show_icons=true&locale=en" alt="ajeet8395" /></p>
+**[Modern Weather](https://weather-application-seven-silk.vercel.app/)** ([code](https://github.com/ajeet8395/Weather-Application))<br>
+Live weather, air quality, UV index and a 5-day forecast, with a map of the city you search. Next.js, Tailwind CSS and Leaflet.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ajeet8395&" alt="ajeet8395" /></p>
+## What I work with
+
+<img src="./stack.svg" width="100%" alt="React, Next.js, TypeScript, JavaScript, Redux, Tailwind, LiveKit, WebRTC, Capacitor, Vite, GitHub Actions, Vercel, Node.js, Express, Prisma, PostgreSQL, MySQL, MongoDB">
+
+To find slow code, I use Chrome DevTools, Lighthouse and adb. I'm studying data structures, Node.js and AI tooling right now.
